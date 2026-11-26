@@ -34,15 +34,29 @@ small{display:block;color:var(--muted)}
 </div>
 
 <div class="card">
-<h2>Host a world</h2>
-<p>Poke Race runs as an App on a <a href="https://k2.dev">K2</a> server.</p>
+<h2>Run Poke Race on your own K2 server</h2>
+<p>You run it on your own machine.</p>
+<p><b>What you need</b></p>
+<ul>
+<li>A Linux computer or server running K2. Poke Race runs as a container App in K2, which needs Linux. Macs and Windows PCs can't run it.</li>
+<li>A public address, one of:
+<ul>
+<li>a K2 address through K2 Connect (works behind a home router). This needs a K2 Connect account on the Pro plan (see K2's website for current plans); or</li>
+<li>your own domain, on a server with a public IP address (no K2 Connect plan needed).</li>
+</ul></li>
+</ul>
+<p><b>Steps (with a K2 Connect address)</b></p>
 <ol>
-<li><b>Get K2.</b> Poke Race needs a K2 server with a tunnel, on your own computer or a server. See <a href="https://k2.dev">k2.dev</a>. You need to be the server's owner (some install steps ask for the owner's approval).</li>
-<li><b>Download the Poke Race package</b> and its checksum file from the latest release:<br>
+<li>Install K2 on your Linux machine.</li>
+<li>Create a K2 Connect account on K2's website, confirm your email, then in the Dashboard choose a K2 address and the Pro plan.</li>
+<li>On your machine, sign in to K2 Connect (in the K2 app, or run: <code>k2 connect login</code>). Your machine takes the address you chose.</li>
+<li>Prepare the machine for Apps (once): run <code>k2 app doctor</code>, then <code>k2 app box prepare --install-podman</code> if it asks for it.</li>
+<li>Download the Poke Race package and its checksum file from the latest release:<br>
 <a class="btn" href="https://github.com/baden-ballard/pokerace-releases/releases/latest">Download the latest release</a></li>
-<li><b>Follow <code>INSTALL.md</code></b> inside the package. It walks you (or your K2 agent) through every step: checking the download, installing the App, signing in as its admin, and making your first race.</li>
-<li><b>Invite your friends</b> with the invite link your world's host page gives you.</li>
+<li>Install Poke Race and give it its public address: <code>k2 app install pokerace --tunnel</code>, then deploy it as Poke Race's own instructions (<code>INSTALL.md</code> in the package) describe. If it's already installed: <code>k2 app expose pokerace --tunnel</code>, then <code>k2 app restart pokerace</code>.</li>
 </ol>
+<p>Your game is then at <code>https://pokerace.&lt;your address&gt;</code>.</p>
+<p><small>Prices and plans can change; K2's pricing page is the source of truth.</small></p>
 </div>
 
 <div class="card">
