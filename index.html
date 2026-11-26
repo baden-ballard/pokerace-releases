@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poke Race</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5b6475;--accent:#c62828;--line:#e3e6ec;--code:#eef0f4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151b;--card:#1b2029;--ink:#e8ebf1;--muted:#a3acbd;--accent:#ef5350;--line:#2a3140;--code:#232a36}}
+:root[data-theme="dark"]{--bg:#12151b;--card:#1b2029;--ink:#e8ebf1;--muted:#a3acbd;--accent:#ef5350;--line:#2a3140;--code:#232a36}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 16px 64px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:18px}
+h1{margin:0 0 6px;font-size:32px}
+h2{margin:0 0 10px;font-size:20px}
+p,li{color:var(--muted)}
+p{margin:0 0 12px}
+ol{margin:0;padding-left:22px}
+li{margin:6px 0}
+a{color:var(--accent)}
+a.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:10px;margin:4px 0 10px}
+code{background:var(--code);padding:2px 6px;border-radius:6px;font-size:14px;word-break:break-all}
+small{display:block;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<div class="card">
+<h1>Poke Race</h1>
+<p>A race layer for Pokémon FireRed. Host a shared world, and up to four friends race through the game together: first to each badge, legendaries, and the Champion title. Battle and trade each other along the way while the gym leaders and Elite Four keep getting stronger.</p>
+<p>Every player uses their own copy of the game. Nothing here contains a game, ROM, BIOS or Nintendo files.</p>
+</div>
+
+<div class="card">
+<h2>Host a world</h2>
+<p>Poke Race runs as an App on a <a href="https://k2.dev">K2</a> server.</p>
+<ol>
+<li><b>Get K2.</b> Poke Race needs a K2 server with a tunnel, on your own computer or a server. See <a href="https://k2.dev">k2.dev</a>. You need to be the server's owner (some install steps ask for the owner's approval).</li>
+<li><b>Download the Poke Race package</b> and its checksum file from the latest release:<br>
+<a class="btn" href="https://github.com/baden-ballard/pokerace-releases/releases/latest">Download the latest release</a></li>
+<li><b>Follow <code>INSTALL.md</code></b> inside the package. It walks you (or your K2 agent) through every step: checking the download, installing the App, signing in as its admin, and making your first race.</li>
+<li><b>Invite your friends</b> with the invite link your world's host page gives you.</li>
+</ol>
+</div>
+
+<div class="card">
+<h2>Join a friend's world</h2>
+<p>Ask your host for their invite link. It opens your world's own page, where you sign up, download the game launcher (Mac or Windows) and press PLAY. You'll need your own copy of Pokémon FireRed.</p>
+</div>
+
+<small>A personal fan project. Not affiliated with Nintendo, Game Freak, Creatures or The Pokémon Company. The player launcher includes the mGBA emulator under its MPL-2.0 licence.</small>
+</main>
+</body>
+</html>
