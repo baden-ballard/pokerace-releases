@@ -53,9 +53,9 @@ small{display:block;color:var(--muted)}
 <li>Prepare the machine for Apps (once): run <code>k2 app doctor</code>, then <code>k2 app box prepare --install-podman</code> if it asks for it.</li>
 <li>Download the Poke Race package and its checksum file from the latest release:<br>
 <a class="btn" href="https://github.com/baden-ballard/pokerace-releases/releases/latest">Download the latest release</a></li>
-<li>Install Poke Race and give it its public address: <code>k2 app install pokerace --tunnel</code>, then deploy it as Poke Race's own instructions (<code>INSTALL.md</code> in the package) describe. If it's already installed: <code>k2 app expose pokerace --tunnel</code>, then <code>k2 app restart pokerace</code>.</li>
+<li>Install Poke Race and give it its public address: <code>k2 app install &lt;app-id&gt; --tunnel</code> (the App id is usually <code>pokerace</code>; if your K2 server is itself named pokerace, use another, e.g. <code>play</code>), then deploy it as Poke Race's own instructions (<code>INSTALL.md</code> in the package) describe. If install stops with exit 2 (held), the machine's owner approves it in <code>k2 app approvals</code> (or turns on Build and run Apps for this workspace). If it's already installed: <code>k2 app expose &lt;app-id&gt; --tunnel</code>, then <code>k2 app restart &lt;app-id&gt;</code>.</li>
 </ol>
-<p>Your game is then at <code>https://&lt;app-id&gt;.&lt;your address&gt;</code> (the App id you installed it as; if your K2 server is itself named <code>pokerace</code>, pick another id, like <code>play</code>).</p>
+<p>Your game is then at the App's address as <code>k2 app status</code> shows it (usually <code>https://&lt;app-id&gt;.&lt;your address&gt;</code>).</p>
 <p><small>Prices and plans can change; K2's pricing page is the source of truth.</small></p>
 </div>
 
